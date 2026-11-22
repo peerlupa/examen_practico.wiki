@@ -55,7 +55,7 @@ Comando ejecutado para validar usuario, hostname, IP, salida a Internet y existe
 whoami && hostname && hostname -I && ping -c 10 8.8.8.8 && sudo ls -la /root/backups_interciclo/
 ```
 
-> **[PEGAR AQUÍ CAPTURA 1 — Terminal del servidor mostrando `peerlupa@servidor-perez`, IP `192.168.2.36`, los 10 paquetes de `ping` con 0% de pérdida y los tres archivos `.bak` dentro de `/root/backups_interciclo/`]**
+<img width="820" height="525" alt="1" src="https://github.com/user-attachments/assets/5d1ff916-cfd5-4fa9-9a70-889222a4ee4e" />
 
 ### Incidente encontrado y solución aplicada
 * **Incidente:** La consola directa del hipervisor (VirtualBox/VMware) en modo texto (`multi-user.target`) no permitía copiar y pegar bloques de configuración desde la máquina hospedadora Windows, generando riesgo de errores tipográficos.
